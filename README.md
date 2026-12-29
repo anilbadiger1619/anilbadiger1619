@@ -1,78 +1,125 @@
-# Anil Badiger | Personal Portfolio
-Welcome to my personal portfolio website! 👋
+<div align="center">
 
-I am **Anil Badiger**, a Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, Python, and Web Development.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
+  <img src="assets/readme/hero-dark.svg" alt="Anil Badiger — Computer Science student, AI and machine learning enthusiast, web developer" width="1200">
+</picture>
 
-This portfolio showcases my skills, projects, education, and technical interests.
+<a href="https://anilbadiger1619.github.io/personal-portfolio/">Portfolio</a> ·
+<a href="https://github.com/anilbadiger">GitHub</a> ·
+<a href="https://www.linkedin.com/in/anilbadiger/">LinkedIn</a> ·
+<a href="mailto:anilbadiger@example.com">Email</a>
 
-## 🌐 Live Website
-[View My Portfolio](https://anilbadiger1619.github.io/personal-portfolio/)
+</div>
 
-## ✨ Features
+## About
 
-- Modern and professional UI design
-- Responsive layout for mobile and desktop
-- About Me section
-- Technical Skills showcase
-- Projects and achievements
-- Education details
-- Contact section
-- Smooth scrolling and interactive animations
-- Dark-themed design
+I’m **Anil Badiger**, a Computer Science Engineering student from Karnataka, India. I’m interested in Artificial Intelligence, Machine Learning, Python, Web Development, databases, and building practical technology solutions for real-world problems.
 
-## 🛠️ Technologies Used
+My work combines data, algorithms, and thoughtful software design to create useful technology with a clean user experience.
 
-- HTML5
-- CSS3
-- JavaScript
-- Font Awesome
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+  <img src="assets/readme/divider-dark.svg" alt="Signal Atlas route divider" width="1200">
+</picture>
 
-## 📂 Project Structure
+## Featured Projects
 
-```
-Anil-Badiger/
-│
-├── portfolio/
-│   ├── index.html
-│   ├── style.css
-│   ├── script.js
-│   ├── Anil_Badiger_Resume.txt
-│   └── images/
-│       └── profile.jpg
-│
-└── README.md
-```
+<div align="center">
 
-## 🚀 How to Run Locally
+<a href="https://github.com/anilbadiger">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-plant-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-plant-light.svg">
+  <img src="assets/readme/project-plant-dark.svg" alt="Plant Disease Detection — detects plant diseases from leaf images for faster agricultural diagnosis" width="1200">
+</picture>
+</a>
 
-1. Clone this repository:
+<a href="https://github.com/anilbadiger">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-mask-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-mask-light.svg">
+  <img src="assets/readme/project-mask-dark.svg" alt="Face Mask Detection — identifies whether a person is wearing a mask correctly through camera input" width="1200">
+</picture>
+</a>
 
-```
-git clone https://github.com/anilbadiger1619/personal-portfolio.git
-```
-2. Open the project in VS Code.
-3. Open the `portfolio` folder.
-4. Open `index.html`.
-5. Right-click and select **Open with Live Server**.
+<a href="https://github.com/anilbadiger">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-crop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-crop-light.svg">
+  <img src="assets/readme/project-crop-dark.svg" alt="Crop Yield Prediction — predicts crop yield from environmental and agricultural factors" width="1200">
+</picture>
+</a>
 
-## 📌 Featured Projects
+<a href="https://github.com/anilbadiger">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/project-water-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/project-water-light.svg">
+  <img src="assets/readme/project-water-dark.svg" alt="Water Quality Prediction — analyzes water parameters and predicts quality levels for safer monitoring" width="1200">
+</picture>
+</a>
 
-- Plant Disease Detection
-- Face Mask Detection
-- Crop Yield Prediction
-- Water Quality Prediction
+</div>
 
-## 📬 Connect With Me
+**Project-specific live sites or repositories were not present in the portfolio source.** The project card links currently point to the GitHub profile only.
 
-- **GitHub:** [https://github.com/anilbadiger1619](https://github.com/anilbadiger1619)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your email address]
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+  <img src="assets/readme/divider-dark.svg" alt="Signal Atlas route divider" width="1200">
+</picture>
 
-## 📄 License
-This project is created for personal portfolio and educational purposes.
+## Tech Stack
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/stack-light.svg">
+  <img src="assets/readme/stack-dark.svg" alt="Technical stack map — AI and machine learning, Python, web development, MySQL, Java and OpenCV" width="1200">
+</picture>
 
-⭐ If you like my portfolio, feel free to explore and connect with me!
+**Core:** HTML, CSS, JavaScript, Python, Java, MySQL, Artificial Intelligence, Machine Learning<br>
+**Project tools:** OpenCV, Pandas, Scikit-learn, TensorFlow
 
-**© 2026 Anil Badiger. All Rights Reserved.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+  <img src="assets/readme/divider-dark.svg" alt="Signal Atlas route divider" width="1200">
+</picture>
+
+## Experience Highlights
+
+### Education
+
+**Diploma in Computer Science and Engineering**<br>
+Your Diploma College, Karnataka<br>
+Focused on programming, databases, operating systems, software development, computer networks, and engineering fundamentals.
+
+### Learning & Project Highlights
+
+- Completed focused learning in AI and Machine Learning concepts, model workflows, and practical AI applications.
+- Strengthened Python through programming exercises, data handling, automation, and project development.
+- Designed and developed multiple AI and ML projects addressing agriculture and safety problems.
+- Continue exploring modern technologies and improving technical skills.
+
+**No employment history was present in the portfolio source.**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/divider-light.svg">
+  <img src="assets/readme/divider-dark.svg" alt="Signal Atlas route divider" width="1200">
+</picture>
+
+## Contact
+
+<a href="mailto:anilbadiger@example.com">Email</a> ·
+<a href="https://www.linkedin.com/in/anilbadiger/">LinkedIn</a> ·
+<a href="https://github.com/anilbadiger">GitHub</a> ·
+<a href="https://anilbadiger1619.github.io/personal-portfolio/">Live Portfolio</a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/footer-light.svg">
+  <img src="assets/readme/footer-dark.svg" alt="Anil Badiger closing footer — open to ideas, collaborations, internships and learning" width="1200">
+</picture>
