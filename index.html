@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anil Badiger - Creative Developer and AI & ML Enthusiast portfolio.">
+  <title>Anil Badiger | Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="loader" class="loader" aria-label="Loading portfolio">
+    <div class="loader-orbit"><span></span><span></span><span></span></div>
+    <p>Loading experience...</p>
+  </div>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand" aria-label="Anil Badiger home">
+      <span>A</span>B<span>.</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> Available for opportunities</p>
+        <h1>Hi, I'm <strong>Anil Badiger</strong></h1>
+        <h2><span id="typed-text"></span><span class="typing-cursor">|</span></h2>
+        <p class="hero-description">I build immersive digital experiences, intelligent machine learning solutions, and modern web products that turn bold ideas into reality.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="#contact" class="btn btn-secondary">Contact Me <i class="fa-solid fa-paper-plane"></i></a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>7+</strong><span>Core Skills</span></div>
+          <div><strong>5</strong><span>Featured Projects</span></div>
+          <div><strong>∞</strong><span>Curiosity</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" id="hero-visual">
+        <div class="orbit-ring ring-one"></div>
+        <div class="orbit-ring ring-two"></div>
+        <div class="floating-shape shape-cube"><i class="fa-solid fa-code"></i></div>
+        <div class="floating-shape shape-sphere"><i class="fa-solid fa-brain"></i></div>
+        <div class="floating-shape shape-pyramid"><i class="fa-solid fa-database"></i></div>
+        <div class="profile-3d" id="profile-3d">
+          <div class="profile-frame">
+            <div class="profile-glow"></div>
+            <img src="profile.webp" alt="Anil Badiger profile">
+          </div>
+        </div>
+        <div class="status-pill"><i class="fa-solid fa-circle"></i> Building the future</div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section"><span></span>Scroll</a>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Get to know me</p>
+        <h2>About <strong>Me</strong></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card reveal">
+          <div class="card-number">01</div>
+          <h3>Creative Developer & AI Enthusiast</h3>
+          <p>I am a passionate developer focused on building elegant, accessible web experiences and intelligent systems. My work blends clean code, creative design, and practical machine learning to solve meaningful problems.</p>
+          <p>I enjoy learning emerging technologies, transforming complex ideas into simple products, and continuously improving my craft.</p>
+          <div class="interest-tags">
+            <span>AI & ML</span><span>Web Design</span><span>Data Science</span><span>Innovation</span>
+          </div>
+        </div>
+        <div class="about-card glass-card reveal">
+          <div class="card-number">02</div>
+          <h3>Education & Goals</h3>
+          <div class="mini-info">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div><strong>Computer Science & Engineering</strong><span>Building a strong foundation in software, data, and intelligent systems.</span></div>
+          </div>
+          <div class="mini-info">
+            <i class="fa-solid fa-bullseye"></i>
+            <div><strong>Career Goal</strong><span>Become a product-focused AI engineer creating useful, human-centered technology.</span></div>
+          </div>
+          <div class="mini-info">
+            <i class="fa-solid fa-lightbulb"></i>
+            <div><strong>Interests</strong><span>Deep learning, full-stack development, computer vision, and creative technology.</span></div>
+          </div>
+        </div>
+        <div class="profile-card-3d glass-card reveal" id="profile-card-3d">
+          <div class="profile-card-inner">
+            <div class="avatar-ring"><img src="profile.webp" alt="Anil Badiger profile"></div>
+            <h3>Anil Badiger</h3>
+            <p>Creative Developer</p>
+            <div class="card-socials">
+              <a href="https://github.com/search?q=Anil+Badiger&type=users" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.linkedin.com/search/results/all/?keywords=Anil%20Badiger" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> What I work with</p>
+        <h2>My <strong>Skills</strong></h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-cards">
+          <article class="skill-card glass-card reveal" data-level="88"><div class="skill-icon html"><i class="fa-brands fa-html5"></i></div><h3>HTML5</h3><p>Semantic, accessible structure</p><div class="progress"><span></span></div><b>88%</b></article>
+          <article class="skill-card glass-card reveal" data-level="90"><div class="skill-icon css"><i class="fa-brands fa-css3-alt"></i></div><h3>CSS3</h3><p>Responsive, modern interfaces</p><div class="progress"><span></span></div><b>90%</b></article>
+          <article class="skill-card glass-card reveal" data-level="82"><div class="skill-icon js"><i class="fa-brands fa-js"></i></div><h3>JavaScript</h3><p>Interactive web experiences</p><div class="progress"><span></span></div><b>82%</b></article>
+          <article class="skill-card glass-card reveal" data-level="85"><div class="skill-icon python"><i class="fa-brands fa-python"></i></div><h3>Python</h3><p>Automation and AI solutions</p><div class="progress"><span></span></div><b>85%</b></article>
+          <article class="skill-card glass-card reveal" data-level="76"><div class="skill-icon flask"><i class="fa-solid fa-flask"></i></div><h3>Flask</h3><p>Lightweight web applications</p><div class="progress"><span></span></div><b>76%</b></article>
+          <article class="skill-card glass-card reveal" data-level="80"><div class="skill-icon ml"><i class="fa-solid fa-brain"></i></div><h3>Machine Learning</h3><p>Predictive intelligent systems</p><div class="progress"><span></span></div><b>80%</b></article>
+          <article class="skill-card glass-card reveal" data-level="78"><div class="skill-icon sql"><i class="fa-solid fa-database"></i></div><h3>SQL</h3><p>Structured data and queries</p><div class="progress"><span></span></div><b>78%</b></article>
+        </div>
+        <aside class="skills-visual glass-card reveal">
+          <div class="core-orb"><div class="orb-core"><i class="fa-solid fa-bolt"></i></div><span class="satellite s1">HTML</span><span class="satellite s2">PY</span><span class="satellite s3">ML</span><span class="satellite s4">SQL</span></div>
+          <h3>Always Learning</h3><p>Technology evolves. So do I.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Selected work</p>
+        <h2>Featured <strong>Projects</strong></h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card glass-card reveal">
+          <div class="project-top"><span>01</span><i class="fa-solid fa-chart-line"></i></div>
+          <h3>Student Performance Prediction</h3>
+          <p>Machine learning model that analyzes academic and behavioral factors to predict student performance and identify areas for support.</p>
+          <div class="project-tags"><span>Python</span><span>ML</span><span>Data</span></div>
+          <a href="https://github.com/search?q=Student+Performance+Prediction&type=repositories" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-brands fa-github"></i></a>
+        </article>
+        <article class="project-card glass-card reveal">
+          <div class="project-top"><span>02</span><i class="fa-solid fa-mask-face"></i></div>
+          <h3>Face Mask Detection Using CNN</h3>
+          <p>Computer vision system using convolutional neural networks to detect face masks in real-time through camera feeds.</p>
+          <div class="project-tags"><span>CNN</span><span>OpenCV</span><span>AI</span></div>
+          <a href="https://github.com/search?q=Face+Mask+Detection+CNN&type=repositories" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-brands fa-github"></i></a>
+        </article>
+        <article class="project-card glass-card reveal">
+          <div class="project-top"><span>03</span><i class="fa-solid fa-leaf"></i></div>
+          <h3>Plant Disease Detection</h3>
+          <p>Deep learning application that identifies plant leaf diseases from images and helps farmers take faster preventive action.</p>
+          <div class="project-tags"><span>Deep Learning</span><span>CNN</span><span>Vision</span></div>
+          <a href="https://github.com/search?q=Plant+Disease+Detection&type=repositories" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-brands fa-github"></i></a>
+        </article>
+        <article class="project-card glass-card reveal">
+          <div class="project-top"><span>04</span><i class="fa-solid fa-envelope-circle-check"></i></div>
+          <h3>Email Spam Detection</h3>
+          <p>NLP classification system that learns from email text patterns to filter unwanted spam with improved accuracy.</p>
+          <div class="project-tags"><span>NLP</span><span>Python</span><span>ML</span></div>
+          <a href="https://github.com/search?q=Email+Spam+Detection&type=repositories" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-brands fa-github"></i></a>
+        </article>
+        <article class="project-card glass-card reveal">
+          <div class="project-top"><span>05</span><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Credit Card Fraud Detection</h3>
+          <p>Anomaly detection model designed to recognize suspicious transaction patterns and reduce fraudulent card activity.</p>
+          <div class="project-tags"><span>Fraud</span><span>Scikit-learn</span><span>Data</span></div>
+          <a href="https://github.com/search?q=Credit+Card+Fraud+Detection&type=repositories" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-brands fa-github"></i></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section education">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> My journey</p>
+        <h2>Education <strong>Timeline</strong></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <article class="timeline-item reveal left">
+          <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-year">Current</span>
+            <h3>Computer Science & Engineering</h3>
+            <p>Building expertise in software development, databases, algorithms, artificial intelligence, and machine learning.</p>
+            <div class="timeline-tags"><span>Software</span><span>AI & ML</span><span>Data Structures</span></div>
+          </div>
+        </article>
+        <article class="timeline-item reveal right">
+          <div class="timeline-dot"><i class="fa-solid fa-book-open"></i></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-year">Continuous</span>
+            <h3>Self-Directed Learning</h3>
+            <p>Exploring modern web development, deep learning, computer vision, cloud tools, and creative coding through projects.</p>
+            <div class="timeline-tags"><span>Online Courses</span><span>Projects</span><span>Research</span></div>
+          </div>
+        </article>
+        <article class="timeline-item reveal left">
+          <div class="timeline-dot"><i class="fa-solid fa-trophy"></i></div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-year">Next Goal</span>
+            <h3>Professional AI Engineering</h3>
+            <p>Develop scalable, reliable AI products that combine strong engineering practices with thoughtful user experiences.</p>
+            <div class="timeline-tags"><span>AI Engineer</span><span>Product</span><span>Impact</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Let's create something</p>
+        <h2>Get In <strong>Touch</strong></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Have a project in mind?</h3>
+          <p>Let's discuss ideas, opportunities, or a collaboration. I am always excited to meet creative people and solve interesting problems.</p>
+          <div class="contact-method"><i class="fa-solid fa-envelope"></i><div><span>Email</span><strong>anilbadiger@example.com</strong></div></div>
+          <div class="contact-method"><i class="fa-solid fa-location-dot"></i><div><span>Location</span><strong>India · Available remotely</strong></div></div>
+          <div class="contact-method"><i class="fa-solid fa-clock"></i><div><span>Response</span><strong>Usually within 24 hours</strong></div></div>
+          <div class="social-row">
+            <a href="https://github.com/search?q=Anil+Badiger&type=users" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/search/results/all/?keywords=Anil%20Badiger" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form glass-card reveal" novalidate>
+          <div class="form-row">
+            <label>Your Name<input type="text" name="name" placeholder="John Doe" required minlength="2"></label>
+            <label>Email Address<input type="email" name="email" placeholder="john@example.com" required></label>
+          </div>
+          <label>Subject<input type="text" name="subject" placeholder="Project inquiry" required minlength="3"></label>
+          <label>Message<textarea name="message" rows="6" placeholder="Tell me about your idea..." required minlength="10"></textarea></label>
+          <button type="submit" class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="brand"><span>A</span>B<span>.</span></a>
+    <p>Designed with passion by <strong>Anil Badiger</strong>.</p>
+    <a href="#home" class="back-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
