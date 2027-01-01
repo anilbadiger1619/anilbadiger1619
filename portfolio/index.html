@@ -3,293 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Anil Badiger - Computer Science Engineering student specializing in AI and Machine Learning.">
-    <title>Anil Badiger | AI & ML Portfolio</title>
-
-    <!-- External fonts and icons -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Anil Badiger - Frontend Developer portfolio.">
+    <title>Anil Badiger | Frontend Developer</title>
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="home/style.css">
+    <link rel="stylesheet" href="about/style.css">
+    <link rel="stylesheet" href="certificate/style.css">
+    <link rel="stylesheet" href="projects/style.css">
+    <link rel="stylesheet" href="contact/style.css">
 </head>
 <body>
-    <!-- Fixed navigation -->
-    <header class="header" id="header">
-        <nav class="navbar container" aria-label="Primary navigation">
-            <a href="#home" class="logo" aria-label="Go to home">A<span>B</span>.</a>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Open navigation" aria-expanded="false">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#certifications" class="nav-link">Achievements</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+    <header class="header">
+        <nav class="container nav" aria-label="Primary navigation">
+            <a class="logo" href="#home" aria-label="Anil Badiger home">A<span>B</span>.</a>
+            <button class="nav__toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <ul class="nav__menu">
+                <li><a class="nav__link active" href="#home">Home</a></li>
+                <li><a class="nav__link" href="#about">About</a></li>
+                <li><a class="nav__link" href="#certificate">Certificate</a></li>
+                <li><a class="nav__link" href="#projects">Projects</a></li>
+                <li><a class="nav__link" href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
-
-    <main>
-        <!-- Home / hero section -->
-        <section class="home section" id="home">
-            <div class="home-orb orb-one"></div>
-            <div class="home-orb orb-two"></div>
-            <div class="home-container container">
-                <div class="home-content reveal">
-                    <span class="eyebrow"><i class="fa-solid fa-sparkles"></i> Welcome to my portfolio</span>
-                    <h1>Hi, I'm <span>Anil Badiger</span></h1>
-                    <h2>Computer Science Student <span>|</span> AI & ML Enthusiast <span>|</span> Web Developer</h2>
-                    <p>
-                        I am a Computer Science Engineering student passionate about building intelligent
-                        solutions with Artificial Intelligence, Machine Learning, Python, and modern web technologies.
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="Anil_Badiger_Resume.txt" class="btn btn-primary" download>
-                            <i class="fa-solid fa-download"></i> Download Resume
-                        </a>
-                        <a href="#contact" class="btn btn-outline">
-                            <i class="fa-solid fa-paper-plane"></i> Contact Me
-                        </a>
-                    </div>
-                    <div class="hero-socials">
-                        <a href="https://www.linkedin.com/in/anilbadiger/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="https://github.com/anilbadiger" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                        <a href="mailto:anilbadiger@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-                    </div>
-                </div>
-                <div class="home-image reveal">
-                    <div class="profile-ring">
-                        <img src="images/profile.jpg" alt="Portrait placeholder for Anil Badiger">
-                    </div>
-                    <div class="floating-badge badge-one"><i class="fa-solid fa-brain"></i><span>AI & ML</span></div>
-                    <div class="floating-badge badge-two"><i class="fa-solid fa-code"></i><span>Developer</span></div>
-                </div>
-            </div>
-            <a href="#about" class="scroll-down" aria-label="Scroll to about section"><i class="fa-solid fa-arrow-down"></i></a>
-        </section>
-
-        <!-- About section -->
-        <section class="about section" id="about">
-            <div class="container">
-                <div class="section-title reveal">
-                    <span>Get to know me</span>
-                    <h2>About <em>Me</em></h2>
-                </div>
-                <div class="about-grid">
-                    <div class="about-visual reveal">
-                        <div class="about-card">
-                            <i class="fa-solid fa-user-graduate"></i>
-                            <h3>Computer Science Engineer</h3>
-                            <p>Learning, building, and growing every day.</p>
-                        </div>
-                    </div>
-                    <div class="about-content reveal">
-                        <h3>Turning ideas into intelligent digital experiences.</h3>
-                        <p>
-                            I am a Computer Science Engineering student from Karnataka, India, with a strong
-                            interest in Artificial Intelligence and Machine Learning. I enjoy solving real-world
-                            problems using data, algorithms, and thoughtful software design.
-                        </p>
-                        <p>
-                            My core interests include Python, Machine Learning, AI applications, Web Development,
-                            database systems, and creating projects that combine useful technology with a clean user experience.
-                        </p>
-                        <div class="about-stats">
-                            <div><strong>8+</strong><span>Core Skills</span></div>
-                            <div><strong>4</strong><span>Major Projects</span></div>
-                            <div><strong>100%</strong><span>Curiosity</span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills section -->
-        <section class="skills section" id="skills">
-            <div class="container">
-                <div class="section-title reveal">
-                    <span>My technical toolkit</span>
-                    <h2>My <em>Skills</em></h2>
-                </div>
-                <div class="skills-grid">
-                    <article class="skill-card reveal"><i class="fa-brands fa-html5"></i><h3>HTML</h3><p>Semantic and accessible structure</p></article>
-                    <article class="skill-card reveal"><i class="fa-brands fa-css3-alt"></i><h3>CSS</h3><p>Responsive modern layouts</p></article>
-                    <article class="skill-card reveal"><i class="fa-brands fa-js"></i><h3>JavaScript</h3><p>Interactive browser experiences</p></article>
-                    <article class="skill-card reveal"><i class="fa-brands fa-python"></i><h3>Python</h3><p>Automation and AI development</p></article>
-                    <article class="skill-card reveal"><i class="fa-brands fa-java"></i><h3>Java</h3><p>Object-oriented programming</p></article>
-                    <article class="skill-card reveal"><i class="fa-solid fa-database"></i><h3>MySQL</h3><p>Relational database design</p></article>
-                    <article class="skill-card reveal"><i class="fa-solid fa-robot"></i><h3>Artificial Intelligence</h3><p>Intelligent system concepts</p></article>
-                    <article class="skill-card reveal"><i class="fa-solid fa-chart-line"></i><h3>Machine Learning</h3><p>Prediction and classification</p></article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects section -->
-        <section class="projects section" id="projects">
-            <div class="container">
-                <div class="section-title reveal">
-                    <span>Selected work</span>
-                    <h2>Featured <em>Projects</em></h2>
-                </div>
-                <div class="projects-grid">
-                    <article class="project-card reveal">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1530836369250-ef72a9f5cda8?auto=format&fit=crop&w=900&q=80" alt="Green plant leaves representing plant disease detection">
-                            <span>AI / Computer Vision</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Plant Disease Detection</h3>
-                            <p>Detects plant diseases from leaf images using computer vision and machine learning to support faster agricultural diagnosis.</p>
-                            <div class="tech-tags"><span>Python</span><span>OpenCV</span><span>ML</span></div>
-                            <a href="https://github.com/anilbadiger" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </article>
-                    <article class="project-card reveal">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?auto=format&fit=crop&w=900&q=80" alt="Face mask detection project">
-                            <span>AI / Deep Learning</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Face Mask Detection</h3>
-                            <p>Real-time face mask detection system that identifies whether a person is wearing a mask correctly through camera input.</p>
-                            <div class="tech-tags"><span>Python</span><span>TensorFlow</span><span>OpenCV</span></div>
-                            <a href="https://github.com/anilbadiger" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </article>
-                    <article class="project-card reveal">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=900&q=80" alt="Agricultural field representing crop yield prediction">
-                            <span>ML / Prediction</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Crop Yield Prediction</h3>
-                            <p>Predicts crop yield using environmental and agricultural factors to help improve planning and decision-making.</p>
-                            <div class="tech-tags"><span>Python</span><span>Pandas</span><span>Sklearn</span></div>
-                            <a href="https://github.com/anilbadiger" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </article>
-                    <article class="project-card reveal">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1544550285-f813152fb2fd?auto=format&fit=crop&w=900&q=80" alt="Clean water representing water quality prediction">
-                            <span>ML / Data Analysis</span>
-                        </div>
-                        <div class="project-content">
-                            <h3>Water Quality Prediction</h3>
-                            <p>Analyzes water parameters and predicts quality levels to support safer water monitoring and environmental assessment.</p>
-                            <div class="tech-tags"><span>Python</span><span>ML</span><span>Data Analysis</span></div>
-                            <a href="https://github.com/anilbadiger" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education section -->
-        <section class="education section" id="education">
-            <div class="container">
-                <div class="section-title reveal">
-                    <span>Academic journey</span>
-                    <h2>My <em>Education</em></h2>
-                </div>
-                <div class="timeline">
-                    <article class="timeline-item reveal">
-                        <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                        <div class="timeline-content">
-                            <span class="timeline-date">Computer Science Engineering</span>
-                            <h3>Diploma in Computer Science and Engineering</h3>
-                            <h4>Your Diploma College, Karnataka</h4>
-                            <p>Focused on programming, databases, operating systems, software development, computer networks, and engineering fundamentals.</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Certifications & achievements -->
-        <section class="certifications section" id="certifications">
-            <div class="container">
-                <div class="section-title reveal">
-                    <span>Learning milestones</span>
-                    <h2>Certifications & <em>Achievements</em></h2>
-                </div>
-                <div class="achievement-grid">
-                    <article class="achievement-card reveal">
-                        <div class="achievement-icon"><i class="fa-solid fa-award"></i></div>
-                        <span>Certificate</span>
-                        <h3>AI & Machine Learning</h3>
-                        <p>Completed focused learning in machine learning concepts, model workflows, and practical AI applications.</p>
-                    </article>
-                    <article class="achievement-card reveal">
-                        <div class="achievement-icon"><i class="fa-solid fa-certificate"></i></div>
-                        <span>Certificate</span>
-                        <h3>Python Programming</h3>
-                        <p>Strengthened Python skills through programming exercises, data handling, automation, and project development.</p>
-                    </article>
-                    <article class="achievement-card reveal">
-                        <div class="achievement-icon"><i class="fa-solid fa-trophy"></i></div>
-                        <span>Achievement</span>
-                        <h3>Project Builder</h3>
-                        <p>Designed and developed multiple AI and ML projects addressing real-world agriculture and safety problems.</p>
-                    </article>
-                    <article class="achievement-card reveal">
-                        <div class="achievement-icon"><i class="fa-solid fa-medal"></i></div>
-                        <span>Achievement</span>
-                        <h3>Continuous Learner</h3>
-                        <p>Consistently exploring modern technologies, improving technical skills, and building practical solutions.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact section -->
-        <section class="contact section" id="contact">
-            <div class="container">
-                <div class="section-title reveal">
-                    <span>Let's work together</span>
-                    <h2>Contact <em>Me</em></h2>
-                </div>
-                <div class="contact-grid">
-                    <div class="contact-info reveal">
-                        <h3>Have a project or opportunity?</h3>
-                        <p>Feel free to reach out. I am always open to discussing new ideas, collaborations, internships, and learning opportunities.</p>
-                        <div class="contact-item"><i class="fa-solid fa-envelope"></i><div><span>Email</span><a href="mailto:anilbadiger@example.com">anilbadiger@example.com</a></div></div>
-                        <div class="contact-item"><i class="fa-solid fa-phone"></i><div><span>Phone</span><a href="tel:+919876543210">+91 98765 43210</a></div></div>
-                        <div class="contact-item"><i class="fa-brands fa-linkedin-in"></i><div><span>LinkedIn</span><a href="https://www.linkedin.com/in/anilbadiger/" target="_blank" rel="noopener">linkedin.com/in/anilbadiger</a></div></div>
-                        <div class="contact-item"><i class="fa-brands fa-github"></i><div><span>GitHub</span><a href="https://github.com/anilbadiger" target="_blank" rel="noopener">github.com/anilbadiger</a></div></div>
-                    </div>
-                    <form class="contact-form reveal" id="contact-form">
-                        <div class="form-row">
-                            <div class="form-group"><label for="name">Name</label><input type="text" id="name" name="name" placeholder="Your name" required></div>
-                            <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="Your email" required></div>
-                        </div>
-                        <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="Message subject" required></div>
-                        <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea></div>
-                        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
-                        <p class="form-status" id="form-status" role="status"></p>
-                    </form>
-                </div>
-            </div>
-        </section>
+    <main id="page-content" aria-live="polite">
+        <section class="section container"><p>Loading portfolio…</p></section>
     </main>
-
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container footer-content">
-            <a href="#home" class="logo">A<span>B</span>.</a>
-            <p>Copyright © 2026 Anil Badiger. All rights reserved.</p>
-            <div class="footer-socials">
-                <a href="https://www.linkedin.com/in/anilbadiger/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://github.com/anilbadiger" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                <a href="mailto:anilbadiger@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <div class="container footer__inner">
+            <a class="logo" href="#home">A<span>B</span>.</a>
+            <p>© 2027 Anil Badiger. Built with HTML, CSS and JavaScript.</p>
+            <div class="footer__socials">
+                <a href="https://github.com/anilbadiger1619" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.instagram.com/mr_anil_badiger_19/" target="_blank" rel="noopener">Instagram</a>
+                <a href="mailto:anilbadiger1619@gmail.com">Email</a>
             </div>
         </div>
     </footer>
-
-    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
-    <script src="script.js"></script>
+    <a class="back-to-top" href="#home" aria-label="Back to top">↑</a>
+    <script src="home/script.js"></script>
+    <script src="about/script.js"></script>
+    <script src="certificate/script.js"></script>
+    <script src="projects/script.js"></script>
+    <script src="contact/script.js"></script>
+    <script src="assets/js/global.js"></script>
 </body>
 </html>

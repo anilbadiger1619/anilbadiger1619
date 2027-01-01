@@ -1,0 +1,8 @@
+.certificate { background: var(--bg); }
+.certificate__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.certificate__card { min-height: 310px; display: flex; flex-direction: column; padding: 1.6rem; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, rgba(124,92,255,.10), rgba(255,255,255,.025)); }
+.certificate__card > span { color: var(--accent-2); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; }
+.certificate__card h3 { font-size: 1.55rem; line-height: 1.15; margin: 1.2rem 0 .8rem; }
+.certificate__card p { color: var(--muted); }
+.certificate__card a { margin-top: auto; color: var(--accent-2); font-size: .86rem; }
+@media (max-width: 760px) { .certificate__grid { grid-template-columns: 1fr; } }

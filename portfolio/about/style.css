@@ -1,0 +1,10 @@
+.about { background: var(--surface); }
+.about__grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 2rem; }
+.about__card, .about__content { border: 1px solid var(--line); border-radius: var(--radius); padding: 2rem; background: rgba(255,255,255,.025); }
+.about__number { color: var(--accent); font-size: .78rem; letter-spacing: .16em; }
+.about__card h3 { font-size: 2rem; line-height: 1.1; letter-spacing: -.04em; margin: 1.2rem 0; }
+.about__card p, .about__content p { color: var(--muted); }
+.about__content > p:first-child { color: var(--text); font-size: 1.25rem; }
+.about__skills { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 2rem; }
+.about__skills span { padding: .45rem .75rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: .82rem; }
+@media (max-width: 760px) { .about__grid { grid-template-columns: 1fr; } }

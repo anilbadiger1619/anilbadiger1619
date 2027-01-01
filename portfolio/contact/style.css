@@ -1,0 +1,15 @@
+.contact { background: var(--bg); }
+.contact__grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 2rem; }
+.contact__info, .contact__form { border: 1px solid var(--line); border-radius: var(--radius); padding: 2rem; background: rgba(255,255,255,.025); }
+.contact__info h3 { font-size: 2rem; line-height: 1.15; margin-top: 0; }
+.contact__info p { color: var(--muted); }
+.contact__info > a { color: var(--accent-2); }
+.contact__socials { display: flex; gap: 1.2rem; margin-top: 2rem; }
+.contact__socials a { color: var(--muted); }
+.contact__form { display: grid; gap: .55rem; }
+.contact__form label { margin-top: .55rem; font-size: .82rem; color: var(--muted); }
+.contact__form input, .contact__form textarea { width: 100%; color: var(--text); background: #0d0d12; border: 1px solid var(--line); border-radius: 12px; padding: .85rem 1rem; outline: none; }
+.contact__form input:focus, .contact__form textarea:focus { border-color: var(--accent); }
+.contact__form .button { width: fit-content; margin-top: 1rem; }
+.contact__form [data-form-status] { color: var(--accent-2); min-height: 1.5em; }
+@media (max-width: 760px) { .contact__grid { grid-template-columns: 1fr; } }
